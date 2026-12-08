@@ -1,1 +1,1 @@
-[GPXTrack-Map sur perlimpinpin.fr](https://www.perlimpinpin.fr/parcours/gpx-trackmap/gpx-trackmap-un-plugin-pour-joomla)
+[GPXTrack-Map sur perlimpinpin.fr](https://www.perlimpinpin.fr/software)
